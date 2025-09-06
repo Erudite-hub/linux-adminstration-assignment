@@ -4,8 +4,8 @@
 
 ```bash
 GROUP_NAME="devteam"
-USERS=("sherif1" "sherif2" "sherif3" "sherif4" "sherif5")
-DEFAULT_PASSWORD="TempPass123!"
+USERS=("faruq1" "faruq2" "faruq3" "faruq4" "faruq5")
+DEFAULT_PASSWORD="Faruq@123!"
 ```
 
 
